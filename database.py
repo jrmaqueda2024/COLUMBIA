@@ -16,6 +16,10 @@ def obtener_ruta_bd():
     return os.path.join(obtener_carpeta_base(), NOMBRE_BD)
 ffffffffffffffffffffffff
 
+
+sñlvdnmkvndfokvnfdkbvnflkbnfklbnfklbnklfbklfbkflbkfl,bv flb
+
+
 def conectar():
     """Crea y devuelve una conexión a la base de datos.
     check_same_thread=False permite usarla desde la interfaz gráfica sin problemas."""
